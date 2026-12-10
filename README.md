@@ -1,0 +1,32 @@
+# Diente Digital
+
+[Diente Digital](https://dientedigital.app/) es un software para consultorios dentales en México. Reúne agendas, expedientes, fotografías clínicas y formularios preconsulta para que dentistas, ortodoncistas y sus equipos puedan preparar cada visita.
+
+## Flujos de trabajo
+
+| Necesidad | Cómo se usa |
+| --- | --- |
+| Organizar visitas | Programa citas por paciente y revisa su estado antes de atender. |
+| Consultar el historial | Reúne antecedentes, notas, fotografías y documentos en el [expediente clínico dental](https://dientedigital.app/expediente-clinico-dental). |
+| Preparar la cita | Envía un [enlace privado de preconsulta por WhatsApp](https://dientedigital.app/formularios-preconsulta-dental-whatsapp) y valida las respuestas desde el perfil del paciente. |
+| Documentar seguimiento visual | Consulta fotografías y notas en orden cronológico. El [odontograma digital](https://dientedigital.app/odontograma-digital) registra estados y notas por pieza. |
+
+## Elegir un plan
+
+El plan Inicial permite empezar sin tarjeta con hasta 15 pacientes. Profesional y Clínica ofrecen módulos adicionales como agenda, expediente clínico completo y odontograma. Consulta los [planes y precios web](https://dientedigital.app/precios) y los precios vigentes de cada tienda para compras dentro de la app.
+
+## Acceso
+
+- [Abrir la plataforma web](https://dientedigital.app/)
+- [Crear una cuenta](https://dientedigital.app/registro)
+- [Descargar para iPhone](https://apps.apple.com/mx/app/diente-digital/id6798832124)
+- [Descargar para Android](https://play.google.com/store/apps/details?id=agency.calledos.dientedigital)
+
+## Guías y soporte
+
+- [Recursos para consultorios dentales](https://dientedigital.app/recursos)
+- [Seguridad y privacidad](https://dientedigital.app/seguridad-y-privacidad)
+- [Aviso de privacidad](https://dientedigital.app/privacidad)
+- [Soporte de Diente Digital](https://dientedigital.app/soporte)
+
+El análisis asistido de imágenes requiere acceso habilitado y revisión de un profesional. El sitio oficial reúne la información sobre planes y disponibilidad.
