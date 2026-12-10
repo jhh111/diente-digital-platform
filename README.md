@@ -6,7 +6,7 @@
 
 | Necesidad | Cómo se usa |
 | --- | --- |
-| Organizar visitas | Programa citas por paciente y revisa su estado antes de atender. |
+| Organizar visitas | Programa citas por paciente y consulta las próximas visitas en la [agenda dental](https://dientedigital.app/agenda-dental). |
 | Consultar el historial | Reúne antecedentes, notas, fotografías y documentos en el [expediente clínico dental](https://dientedigital.app/expediente-clinico-dental). |
 | Preparar la cita | Envía un [enlace privado de preconsulta por WhatsApp](https://dientedigital.app/formularios-preconsulta-dental-whatsapp) y valida las respuestas desde el perfil del paciente. |
 | Documentar seguimiento visual | Consulta fotografías y notas en orden cronológico. El [odontograma digital](https://dientedigital.app/odontograma-digital) registra estados y notas por pieza. |
@@ -25,6 +25,9 @@ El plan Inicial permite empezar sin tarjeta con hasta 15 pacientes. Profesional 
 ## Guías y soporte
 
 - [Recursos para consultorios dentales](https://dientedigital.app/recursos)
+- [Migrar expedientes dentales](https://dientedigital.app/recursos/migrar-expedientes-dentales)
+- [Confirmar citas dentales por WhatsApp](https://dientedigital.app/recursos/confirmar-citas-dentales-por-whatsapp)
+- [Evaluar IA de apoyo en el consultorio](https://dientedigital.app/recursos/ia-en-consultorio-dental)
 - [Seguridad y privacidad](https://dientedigital.app/seguridad-y-privacidad)
 - [Aviso de privacidad](https://dientedigital.app/privacidad)
 - [Soporte de Diente Digital](https://dientedigital.app/soporte)
